@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+
+# Model files (too large)
+models/
+
+# Data files (encodings)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini

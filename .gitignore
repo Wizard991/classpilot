@@ -1,0 +1,30 @@
+# Python
+classpilot-python/venv/
+classpilot-python/__pycache__/
+classpilot-python/*.pyc
+classpilot-python/models/
+classpilot-python/data/
+classpilot-python/.env
+classpilot-python/gfpgan/
+classpilot-python/yolov8n.pt
+classpilot-python/yolov8n-face.pt
+
+# Spring Boot
+classpilot-backend/target/
+classpilot-backend/.env
+
+# React
+classpilot-frontend/node_modules/
+classpilot-frontend/.env
+classpilot-frontend/build/
+classpilot-frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
